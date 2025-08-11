@@ -1,0 +1,72 @@
+TCMB_Web Klon Projesi
+ Bu proje, Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) web sitesinin bir klonudur. Amacım, modern web teknolojilerini kullanarak dinamik ve etkileşimli bir ön yüz (front-end) geliştirmekti.
+
+Proje Hakkında
+Bu klon projede, TCMB'nin ana sayfasında yer alan bazı temel bileşenleri ve işlevleri yeniden oluşturdum:
+
+Dinamik Slider: Ana sayfada yer alan duyuruları otomatik olarak değişen bir slider ile gösterdim.
+
+Döviz Kurları: İstediğin bir tarihin döviz kurlarını çekebileceğin bir araç geliştirdim. Bu araç, kurları hem tablo hem de grafik olarak görselleştiriyor.
+
+Döviz Hesaplama Aracı: Çekilen kurlar üzerinden döviz miktarını kolayca hesaplayabileceğin bir dönüştürücü ekledim.
+
+Geniş Menü Yapısı (Mega Menu): Tıklanabilir menü öğeleriyle dinamik olarak açılan ve zengin içerik sunan modal pencereler tasarladım.
+
+Responsive Tasarım: Projenin mobil cihazlarda da sorunsuz bir şekilde görüntülenmesi için responsive tasarım tekniklerini kullandım.
+
+Kullanılan Teknolojiler
+Bu projeyi geliştirirken aşağıdaki teknolojilerden faydalandım:
+
+HTML5: Projenin temel iskeletini oluşturdum.
+
+CSS3: Sayfa stilini, düzenini ve modern animasyonları yönettim.
+
+JavaScript (Vanilla JS): Slider ve döviz kuru işlemleri gibi dinamik işlevleri oluşturdum.
+
+PHP: TCMB'nin resmi API'sinden XML formatındaki döviz kuru verilerini çekmek için bir arka uç betiği (kurapi.php) yazdım.
+
+Chart.js: Döviz kurlarını görselleştiren grafiği oluşturmak için kullandığım bir JavaScript kütüphanesi.
+
+Toastr.js: Kullanıcılara bilgilendirici mesajlar (hata veya başarı) göstermek için kullandım.
+
+Font Awesome: Arama butonu ve sosyal medya ikonları gibi görsel öğeler için kullandım.
+
+Proje Yapısı: Hangi Dosya Ne İşe Yarar?
+Proje klasörü, düzenli ve anlaşılır bir yapıya sahiptir. İşte hangi dosyanın/klasörün ne işe yaradığına dair kısa bir açıklama:
+
+TCMB_Web/
+├── css/
+│   ├── reset.css         # Tarayıcıların varsayılan stillerini sıfırlayan dosya.
+│   └── style.css         # Projenin tüm görsel stillerinin bulunduğu ana CSS dosyası.
+├── image/
+│   ├── (görsel dosyaları) # Sitede kullanılan tüm görsellerin saklandığı klasör.
+├── js/
+│   └── app.js            # Projenin tüm JavaScript mantığının yer aldığı dosya. (Slider, döviz işlemleri vb.)
+├── Döviz Dönüştürücü ve Kur Grafiği.pdf
+│   └── (döküman)         # Projenin bu bölümü hakkında detaylı bilgi içeren döküman.
+├── index.html            # Projenin ana HTML sayfası.
+└── kurapi.php            # TCMB'den döviz kuru verilerini çeken ve JSON olarak döndüren arka uç betiği.
+└── README.md             # Projenin nasıl çalıştırılacağı ve yapısı hakkında bilgi veren dosya.
+index.html: Uygulamanın ana sayfası.
+
+css/: Stil dosyalarını içerir.
+
+reset.css: Tarayıcıların farklı varsayılan stillerini eşitlemek için kullanılır.
+
+style.css: Projenin kendi özel stillerini içerir.
+
+js/app.js: Sitenin interaktifliğini sağlayan tüm JavaScript kodlarını içerir.
+
+kurapi.php: fetch ile yapılan istekleri dinleyerek TCMB'den veri çeker ve döndürür.
+
+image/: Projede kullanılan tüm resim ve logolar bu klasörde bulunur.
+
+Nasıl Çalıştırılır?
+Bu projeyi yerel makinenizde çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
+
+Bu repoyu bilgisayarınıza klonlayın.
+
+index.html dosyasını tarayıcınızda açın.
+
+Ancak döviz kuru özelliklerinin çalışması için bir web sunucusuna ihtiyacınız olacak. kurapi.php dosyasını çalıştırmak için WAMP, XAMPP veya benzeri bir yerel sunucu ortamı kurmanız ve projeyi bu sunucunun www veya htdocs klasörüne taşımanız gerekir.
+
